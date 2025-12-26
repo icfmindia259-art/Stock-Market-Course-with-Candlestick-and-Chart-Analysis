@@ -1,0 +1,2 @@
+# Stock-Market-Course-with-Candlestick-and-Chart-Analysis
+Learning stock market trading in India can seem overwhelming at first, but with the right guidance, anyone can master it effectively. A comprehensive stock market course with candlestick and chart analysis is essential for beginners, as it provides a clear understanding of market trends, price movements, and trading strategies. By focusing on candl
